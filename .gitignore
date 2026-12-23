@@ -1,0 +1,21 @@
+# Local databases and config with real settings
+*.db
+*.db-journal
+data/
+config/pins.ini
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated
+build/
+dist/
+*.zip
+*.log
+
+# Node / build output
+node_modules/
+web/dist/

@@ -1,0 +1,8 @@
+{
+  "browser": true,
+  "curly": true,
+  "eqeqeq": true,
+  "undef": true,
+  "unused": false,
+  "globals": { "Pins": true, "define": true, "require": true, "module": true, "jQuery": true, "$": true }
+}

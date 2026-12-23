@@ -1,0 +1,12 @@
+{
+  "name": "pins-quote-desk-requirejs",
+  "version": "1.0.0",
+  "description": "PINS Quote Desk, synthetic training app, AMD modules with RequireJS 2.1.22",
+  "private": true,
+  "scripts": {
+    "build": "r.js -o build.js"
+  },
+  "devDependencies": {
+    "requirejs": "2.1.22"
+  }
+}
